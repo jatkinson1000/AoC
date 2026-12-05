@@ -24,3 +24,20 @@ Learnt:
 - Chaining methods is nice. Used `.iter()`, `.enumerate()`, `.map()`,
   `.collect()`, `.product()`.
   - `.collect()` often used to pull an iterable back into a vector or similar.
+
+### Day 2
+
+Thought a bit and drew a matrix and loop.
+Felt I took a sensible approach rather than brute forcing.
+
+Learnt:
+
+- `HashMap<a, b>` is a "dictionary" here.
+- Beware with `len()`! `str.len()` counts bytes, `str.chars().count()`
+  gives the number of characters in the item.
+- Rust has a `zip()` that can zip two iterables instead of using an
+  `enumerate()` and accessing one by index.
+- If a function takes a reference input then it goes in front of the type,
+  but not the variable. `varname: &Vec` not `&varname: &Vec`.
+- Use slices instead of vectors for generalisability in functions:
+  `&[char]` instead of `&Vec<char>`.
